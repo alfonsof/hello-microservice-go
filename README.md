@@ -24,7 +24,7 @@ docker run --rm -p 8080:8080 hello-microservice-go
 go run ./app
 ```
 
-## Verification
+## Quick tests
 
 ```bash
 curl -sf http://localhost:8080/health
