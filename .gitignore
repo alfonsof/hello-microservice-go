@@ -1,0 +1,31 @@
+# Compiled binaries and build output
+*.exe
+*.exe~
+*.dll
+*.so
+bin/
+dist/
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Dependency vendoring (uncomment if you do not commit vendor/)
+# vendor/
+
+# IDEs / editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and local runtime files
+logs/
+*.log
