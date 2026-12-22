@@ -30,3 +30,7 @@ go run ./app
 curl -sf http://localhost:8080/health
 curl -sf http://localhost:8080/hello
 ```
+
+## License
+
+This code is released under the MIT License. See LICENSE file.
